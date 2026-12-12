@@ -1,0 +1,7 @@
+id,arrival,condition,need_days,verified
+A,1,OK,5,1
+B,2,OK,1,1
+C,3,DAMAGED,1,1
+D,4,OK,3,1
+E,5,OK,2,1
+F,6,OK,1,0
