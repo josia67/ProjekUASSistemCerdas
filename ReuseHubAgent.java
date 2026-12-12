@@ -7,7 +7,7 @@ class Buku{
 
     String keputusan;
     String alasan;
-    int grup; // 0: PRIORITAS, 1: Biasa 2: REview
+
 
     //ngebuat object buku
     public Buku(String id, int arrival, String condition, double needDays, int verified) {
@@ -21,7 +21,4 @@ class Buku{
 }
 
 public class ReuseHubAgent {
-    public static void main(String[] args) {
-       
-    }
 }
